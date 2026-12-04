@@ -61,82 +61,11 @@
 ------------
 
   <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C546%20hrs%2029%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C556%20hrs%2027%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-475%20hrs-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-482%20hrs%2026%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-4-blue?style=flat)
-
-**저는 저녁형 인간이에요. 🦉** 
-
-```text
-🌞 아침                     790 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.11 % 
-🌆 낮　                     1844 commits        ████████░░░░░░░░░░░░░░░░░   32.95 % 
-🌃 저녁                     1717 commits        ████████░░░░░░░░░░░░░░░░░   30.68 % 
-🌙 밤　                     1246 commits        ██████░░░░░░░░░░░░░░░░░░░   22.26 % 
-```
-📅 **제가 가장 생산적인 날은 토요일이에요.** 
-
-```text
-월요일                      839 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.99 % 
-화요일                      858 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.33 % 
-수요일                      832 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.87 % 
-목요일                      747 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.35 % 
-금요일                      762 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.61 % 
-토요일                      866 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.47 % 
-일요일                      693 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.38 % 
-```
-
-
-📊 **저는 이번주를 이렇게 시간을 보냈어요.** 
-
-```text
-🕑︎ Timezone: Asia/Seoul
-
-💬 프로그래밍 언어들: 
-JavaScript               3 hrs 1 min         ███████░░░░░░░░░░░░░░░░░░   26.23 % 
-Java                     2 hrs 59 mins       ██████░░░░░░░░░░░░░░░░░░░   25.92 % 
-Markdown                 2 hrs 28 mins       █████░░░░░░░░░░░░░░░░░░░░   21.50 % 
-Java Properties          1 hr 14 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.74 % 
-XML                      29 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.24 % 
-
-🔥 에디터들: 
-Claude Code              6 hrs 19 mins       ██████████████░░░░░░░░░░░   54.89 % 
-Eclipse                  4 hrs 48 mins       ██████████░░░░░░░░░░░░░░░   41.65 % 
-VS Code                  23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.46 % 
-
-🐱‍💻 프로젝트들: 
-rina                     3 hrs 51 mins       ████████░░░░░░░░░░░░░░░░░   33.48 % 
-lina                     3 hrs 3 mins        ███████░░░░░░░░░░░░░░░░░░   26.58 % 
-dworks5.0                2 hrs 58 mins       ██████░░░░░░░░░░░░░░░░░░░   25.88 % 
-dworks-e2e               1 hr 13 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.60 % 
-workspace-egov           22 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.26 % 
-
-💻 운영 체제들: 
-Windows                  11 hrs 31 mins      █████████████████████████   100.00 % 
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-⏱ AI Coding Time: 6 hrs 32 mins (56.72%)
-
-✍️ 2,068 lines written by AI, 118 lines written by hand (94.6% AI-written)
-
-🔤 2,778,966 Input Tokens, 659,623 Output Tokens
-
-💵 $94.15 Estimated AI Cost This Week
-
-🧠 7 AI Sessions, 97 AI Prompts
-
-Opus                     2,518 lines         █████████████████████████   100.00 % 
-
-🔎 AI Coding Insights:
-🤖 AI-Driven — 94.6% of written lines came from AI
-📝 Concise Prompter — average 305 characters per prompt
-🔁 Iterative Prompter — average 14 prompts per session
-🚀 High AI Trust — 11.6% of changed lines were hand-edited
-```
+![Profile Views](http://img.shields.io/badge/Profile%20Views-5-blue?style=flat)
 
 **저는 주로 JavaScript 언어를 사용해요.** 
 
@@ -151,7 +80,7 @@ Rust                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 03/12/2026 17:21:23 UTC
+ Last Updated on 04/12/2026 22:36:34 UTC
 <!--END_SECTION:waka-->
 
 <div align="center">
