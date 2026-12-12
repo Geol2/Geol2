@@ -61,9 +61,9 @@
 ------------
 
   <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C578%20hrs%2011%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C583%20hrs%2059%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-500%20hrs%2054%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-505%20hrs%205%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-2-blue?style=flat)
 
@@ -71,20 +71,20 @@
 
 ```text
 🌞 아침                     797 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.14 % 
-🌆 낮　                     1872 commits        ████████░░░░░░░░░░░░░░░░░   33.22 % 
-🌃 저녁                     1720 commits        ████████░░░░░░░░░░░░░░░░░   30.52 % 
-🌙 밤　                     1246 commits        ██████░░░░░░░░░░░░░░░░░░░   22.11 % 
+🌆 낮　                     1875 commits        ████████░░░░░░░░░░░░░░░░░   33.26 % 
+🌃 저녁                     1720 commits        ████████░░░░░░░░░░░░░░░░░   30.51 % 
+🌙 밤　                     1246 commits        ██████░░░░░░░░░░░░░░░░░░░   22.10 % 
 ```
 📅 **제가 가장 생산적인 날은 토요일이에요.** 
 
 ```text
-월요일                      848 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.05 % 
+월요일                      848 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.04 % 
 화요일                      859 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.24 % 
-수요일                      838 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.87 % 
+수요일                      838 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.86 % 
 목요일                      753 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.36 % 
-금요일                      778 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.81 % 
-토요일                      866 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.37 % 
-일요일                      693 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.30 % 
+금요일                      781 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.85 % 
+토요일                      866 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.36 % 
+일요일                      693 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.29 % 
 ```
 
 
@@ -94,51 +94,48 @@
 🕑︎ Timezone: Asia/Seoul
 
 💬 프로그래밍 언어들: 
-Java                     8 hrs 30 mins       ███████░░░░░░░░░░░░░░░░░░   29.49 % 
-JavaScript               8 hrs 24 mins       ███████░░░░░░░░░░░░░░░░░░   29.14 % 
-Markdown                 5 hrs 20 mins       █████░░░░░░░░░░░░░░░░░░░░   18.52 % 
-Other                    1 hr 42 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.92 % 
-Python                   1 hr 9 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.03 % 
+JavaScript               8 hrs 30 mins       ███████░░░░░░░░░░░░░░░░░░   29.27 % 
+Java                     7 hrs 46 mins       ███████░░░░░░░░░░░░░░░░░░   26.76 % 
+Markdown                 6 hrs 11 mins       █████░░░░░░░░░░░░░░░░░░░░   21.34 % 
+Other                    1 hr 29 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.14 % 
+Python                   1 hr 4 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.71 % 
 
 🔥 에디터들: 
-Claude Code              20 hrs 14 mins      ██████████████████░░░░░░░   70.20 % 
-Eclipse                  6 hrs 57 mins       ██████░░░░░░░░░░░░░░░░░░░   24.11 % 
-VS Code                  1 hr 36 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.56 % 
-Copilot CLI              1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.10 % 
-Copilot                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
+Claude Code              20 hrs 15 mins      █████████████████░░░░░░░░   69.79 % 
+Eclipse                  5 hrs 44 mins       █████░░░░░░░░░░░░░░░░░░░░   19.75 % 
+VS Code                  3 hrs 2 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.46 % 
 
 🐱‍💻 프로젝트들: 
-lina                     19 hrs              ████████████████░░░░░░░░░   65.90 % 
-dworks5.0                5 hrs 41 mins       █████░░░░░░░░░░░░░░░░░░░░   19.76 % 
-workspace-egov           2 hrs 13 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.73 % 
-1010_doc-inbox           1 hr 28 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.11 % 
-Downloads                14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.85 % 
+lina                     17 hrs 58 mins      ███████████████░░░░░░░░░░   61.89 % 
+dworks5.0                4 hrs 59 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.17 % 
+1010_doc-inbox           3 hrs 3 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.52 % 
+workspace-egov           2 hrs 36 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.98 % 
+Downloads                14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.84 % 
 
 💻 운영 체제들: 
-Windows                  28 hrs 50 mins      █████████████████████████   100.00 % 
+Windows                  29 hrs 2 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 22 hrs 22 mins (77.62%)
+⏱ AI Coding Time: 22 hrs 39 mins (78.03%)
 
-✍️ 7,596 lines written by AI, 683 lines written by hand (91.75% AI-written)
+✍️ 5,011 lines written by AI, 519 lines written by hand (90.61% AI-written)
 
-🔤 8,284,372 Input Tokens, 1,956,075 Output Tokens
+🔤 7,395,167 Input Tokens, 1,713,064 Output Tokens
 
-💵 $192.96 Estimated AI Cost This Week
+💵 $178.39 Estimated AI Cost This Week
 
-🧠 22 AI Sessions, 320 AI Prompts
+🧠 21 AI Sessions, 313 AI Prompts
 
-Opus                     8,017 lines         █████████████████████████   100.00 % 
-GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Opus                     5,356 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 91.75% of written lines came from AI
-📄 Detailed Prompter — average 1,247 characters per prompt
+🤖 AI-Driven — 90.61% of written lines came from AI
+📄 Detailed Prompter — average 694 characters per prompt
 🔁 Iterative Prompter — average 15 prompts per session
-🚀 High AI Trust — 9.4% of changed lines were hand-edited
+🚀 High AI Trust — 10.95% of changed lines were hand-edited
 ```
 
 **저는 주로 JavaScript 언어를 사용해요.** 
@@ -154,7 +151,7 @@ Rust                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 11/12/2026 07:43:24 UTC
+ Last Updated on 12/12/2026 07:43:42 UTC
 <!--END_SECTION:waka-->
 
 <div align="center">
