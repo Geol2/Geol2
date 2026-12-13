@@ -61,9 +61,9 @@
 ------------
 
   <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C583%20hrs%2059%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C585%20hrs%2053%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-505%20hrs%205%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-506%20hrs%2042%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-2-blue?style=flat)
 
@@ -94,48 +94,48 @@
 🕑︎ Timezone: Asia/Seoul
 
 💬 프로그래밍 언어들: 
-JavaScript               8 hrs 30 mins       ███████░░░░░░░░░░░░░░░░░░   29.27 % 
-Java                     7 hrs 46 mins       ███████░░░░░░░░░░░░░░░░░░   26.76 % 
-Markdown                 6 hrs 11 mins       █████░░░░░░░░░░░░░░░░░░░░   21.34 % 
-Other                    1 hr 29 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.14 % 
-Python                   1 hr 4 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.71 % 
+JavaScript               7 hrs 31 mins       ███████░░░░░░░░░░░░░░░░░░   27.87 % 
+Markdown                 6 hrs 11 mins       ██████░░░░░░░░░░░░░░░░░░░   22.95 % 
+Java                     5 hrs 38 mins       █████░░░░░░░░░░░░░░░░░░░░   20.88 % 
+Other                    1 hr 55 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.11 % 
+Python                   1 hr 8 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.23 % 
 
 🔥 에디터들: 
-Claude Code              20 hrs 15 mins      █████████████████░░░░░░░░   69.79 % 
-Eclipse                  5 hrs 44 mins       █████░░░░░░░░░░░░░░░░░░░░   19.75 % 
-VS Code                  3 hrs 2 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.46 % 
+Claude Code              19 hrs 54 mins      ██████████████████░░░░░░░   73.72 % 
+Eclipse                  3 hrs 48 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.09 % 
+VS Code                  3 hrs 17 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.19 % 
 
 🐱‍💻 프로젝트들: 
-lina                     17 hrs 58 mins      ███████████████░░░░░░░░░░   61.89 % 
-dworks5.0                4 hrs 59 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.17 % 
-1010_doc-inbox           3 hrs 3 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.52 % 
-workspace-egov           2 hrs 36 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.98 % 
-Downloads                14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.84 % 
+lina                     15 hrs 1 min        ██████████████░░░░░░░░░░░   55.63 % 
+dworks5.0                4 hrs 59 mins       █████░░░░░░░░░░░░░░░░░░░░   18.46 % 
+1010_doc-inbox           3 hrs 3 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.31 % 
+workspace-egov           2 hrs 36 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.65 % 
+Geol2.github.io          33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.08 % 
 
 💻 운영 체제들: 
-Windows                  29 hrs 2 mins       █████████████████████████   100.00 % 
+Windows                  27 hrs              █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 22 hrs 39 mins (78.03%)
+⏱ AI Coding Time: 22 hrs 10 mins (82.07%)
 
-✍️ 5,011 lines written by AI, 519 lines written by hand (90.61% AI-written)
+✍️ 4,830 lines written by AI, 416 lines written by hand (92.07% AI-written)
 
-🔤 7,395,167 Input Tokens, 1,713,064 Output Tokens
+🔤 7,666,320 Input Tokens, 1,627,000 Output Tokens
 
-💵 $178.39 Estimated AI Cost This Week
+💵 $178.40 Estimated AI Cost This Week
 
-🧠 21 AI Sessions, 313 AI Prompts
+🧠 22 AI Sessions, 313 AI Prompts
 
-Opus                     5,356 lines         █████████████████████████   100.00 % 
+Opus                     4,886 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 90.61% of written lines came from AI
-📄 Detailed Prompter — average 694 characters per prompt
-🔁 Iterative Prompter — average 15 prompts per session
-🚀 High AI Trust — 10.95% of changed lines were hand-edited
+🤖 AI-Driven — 92.07% of written lines came from AI
+📄 Detailed Prompter — average 639 characters per prompt
+🔁 Iterative Prompter — average 14 prompts per session
+🚀 High AI Trust — 9.89% of changed lines were hand-edited
 ```
 
 **저는 주로 JavaScript 언어를 사용해요.** 
@@ -151,7 +151,7 @@ Rust                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 12/12/2026 07:43:42 UTC
+ Last Updated on 13/12/2026 06:03:35 UTC
 <!--END_SECTION:waka-->
 
 <div align="center">
