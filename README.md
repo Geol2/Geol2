@@ -61,29 +61,29 @@
 ------------
 
   <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C585%20hrs%2053%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C594%20hrs%2048%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-506%20hrs%2042%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-510%20hrs%208%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
 **저는 저녁형 인간이에요. 🦉** 
 
 ```text
-🌞 아침                     803 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.20 % 
-🌆 낮　                     1881 commits        ████████░░░░░░░░░░░░░░░░░   33.26 % 
-🌃 저녁                     1726 commits        ████████░░░░░░░░░░░░░░░░░   30.52 % 
-🌙 밤　                     1246 commits        ██████░░░░░░░░░░░░░░░░░░░   22.03 % 
+🌞 아침                     804 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.21 % 
+🌆 낮　                     1883 commits        ████████░░░░░░░░░░░░░░░░░   33.27 % 
+🌃 저녁                     1726 commits        ████████░░░░░░░░░░░░░░░░░   30.50 % 
+🌙 밤　                     1246 commits        ██████░░░░░░░░░░░░░░░░░░░   22.02 % 
 ```
 📅 **제가 가장 생산적인 날은 월요일이에요.** 
 
 ```text
-월요일                      868 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.35 % 
-화요일                      860 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.21 % 
-수요일                      838 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.82 % 
+월요일                      868 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.34 % 
+화요일                      860 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.20 % 
+수요일                      841 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.86 % 
 목요일                      753 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.31 % 
 금요일                      779 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.77 % 
-토요일                      866 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.31 % 
+토요일                      866 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.30 % 
 일요일                      692 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.23 % 
 ```
 
@@ -94,48 +94,49 @@
 🕑︎ Timezone: Asia/Seoul
 
 💬 프로그래밍 언어들: 
-JavaScript               7 hrs 31 mins       ███████░░░░░░░░░░░░░░░░░░   27.87 % 
-Markdown                 6 hrs 11 mins       ██████░░░░░░░░░░░░░░░░░░░   22.95 % 
-Java                     5 hrs 38 mins       █████░░░░░░░░░░░░░░░░░░░░   20.88 % 
-Other                    1 hr 55 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.11 % 
-Python                   1 hr 8 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.23 % 
+Markdown                 6 hrs 59 mins       ██████░░░░░░░░░░░░░░░░░░░   23.10 % 
+JavaScript               6 hrs 38 mins       █████░░░░░░░░░░░░░░░░░░░░   21.96 % 
+Java                     4 hrs 10 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.82 % 
+C++                      3 hrs 17 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.87 % 
+Other                    1 hr 30 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.96 % 
 
 🔥 에디터들: 
-Claude Code              19 hrs 54 mins      ██████████████████░░░░░░░   73.72 % 
-Eclipse                  3 hrs 48 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.09 % 
-VS Code                  3 hrs 17 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.19 % 
+Claude Code              19 hrs 1 min        ████████████████░░░░░░░░░   62.87 % 
+VS Code                  6 hrs 43 mins       ██████░░░░░░░░░░░░░░░░░░░   22.23 % 
+Eclipse                  4 hrs 30 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.90 % 
 
 🐱‍💻 프로젝트들: 
-lina                     15 hrs 1 min        ██████████████░░░░░░░░░░░   55.63 % 
-dworks5.0                4 hrs 59 mins       █████░░░░░░░░░░░░░░░░░░░░   18.46 % 
-1010_doc-inbox           3 hrs 3 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.31 % 
-workspace-egov           2 hrs 36 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.65 % 
-Geol2.github.io          33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.08 % 
+lina                     15 hrs 44 mins      █████████████░░░░░░░░░░░░   51.98 % 
+1008_utils               4 hrs 23 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.49 % 
+dworks5.0                3 hrs 6 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.27 % 
+workspace-egov           1 hr 38 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.43 % 
+1010_doc-inbox           1 hr 34 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.22 % 
 
 💻 운영 체제들: 
-Windows                  27 hrs              █████████████████████████   100.00 % 
+Windows                  30 hrs 16 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 22 hrs 10 mins (82.07%)
+⏱ AI Coding Time: 21 hrs 22 mins (70.62%)
 
-✍️ 4,830 lines written by AI, 416 lines written by hand (92.07% AI-written)
+✍️ 4,967 lines written by AI, 819 lines written by hand (85.85% AI-written)
 
-🔤 7,666,320 Input Tokens, 1,627,000 Output Tokens
+🔤 7,349,674 Input Tokens, 1,758,906 Output Tokens
 
-💵 $178.40 Estimated AI Cost This Week
+💵 $185.43 Estimated AI Cost This Week
 
-🧠 22 AI Sessions, 313 AI Prompts
+🧠 20 AI Sessions, 326 AI Prompts
 
-Opus                     4,886 lines         █████████████████████████   100.00 % 
+Opus                     5,005 lines         █████████████████████████   100.00 % 
+Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 92.07% of written lines came from AI
-📄 Detailed Prompter — average 639 characters per prompt
-🔁 Iterative Prompter — average 14 prompts per session
-🚀 High AI Trust — 9.89% of changed lines were hand-edited
+🤖 AI-Driven — 85.85% of written lines came from AI
+📄 Detailed Prompter — average 823 characters per prompt
+🔁 Iterative Prompter — average 16 prompts per session
+🚀 High AI Trust — 18.26% of changed lines were hand-edited
 ```
 
 **저는 주로 JavaScript 언어를 사용해요.** 
@@ -151,7 +152,7 @@ TypeScript               1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 15/12/2026 12:08:19 UTC
+ Last Updated on 16/12/2026 07:30:31 UTC
 <!--END_SECTION:waka-->
 
 <div align="center">
