@@ -61,19 +61,19 @@
 ------------
 
   <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C596%20hrs%2046%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C601%20hrs%2037%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-511%20hrs%2058%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-516%20hrs%2029%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
 **저는 저녁형 인간이에요. 🦉** 
 
 ```text
-🌞 아침                     804 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.19 % 
-🌆 낮　                     1886 commits        ████████░░░░░░░░░░░░░░░░░   33.30 % 
-🌃 저녁                     1728 commits        ████████░░░░░░░░░░░░░░░░░   30.51 % 
-🌙 밤　                     1246 commits        ██████░░░░░░░░░░░░░░░░░░░   22.00 % 
+🌞 아침                     805 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.21 % 
+🌆 낮　                     1886 commits        ████████░░░░░░░░░░░░░░░░░   33.29 % 
+🌃 저녁                     1728 commits        ████████░░░░░░░░░░░░░░░░░   30.50 % 
+🌙 밤　                     1246 commits        █████░░░░░░░░░░░░░░░░░░░░   21.99 % 
 ```
 📅 **제가 가장 생산적인 날은 월요일이에요.** 
 
@@ -81,7 +81,7 @@
 월요일                      868 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.32 % 
 화요일                      860 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.18 % 
 수요일                      845 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.92 % 
-목요일                      753 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.29 % 
+목요일                      754 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.31 % 
 금요일                      780 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.77 % 
 토요일                      866 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.29 % 
 일요일                      692 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.22 % 
@@ -94,49 +94,49 @@
 🕑︎ Timezone: Asia/Seoul
 
 💬 프로그래밍 언어들: 
-JavaScript               4 hrs 43 mins       █████░░░░░░░░░░░░░░░░░░░░   19.00 % 
-Markdown                 3 hrs 55 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.77 % 
-C++                      3 hrs 49 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.38 % 
-Java                     3 hrs 24 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.67 % 
-Other                    1 hr 40 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.71 % 
+JavaScript               5 hrs 58 mins       ██████░░░░░░░░░░░░░░░░░░░   23.46 % 
+Markdown                 4 hrs 6 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.15 % 
+C++                      3 hrs 49 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.04 % 
+Java                     3 hrs 29 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.69 % 
+Other                    2 hrs 2 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.03 % 
 
 🔥 에디터들: 
-Claude Code              14 hrs 1 min        ██████████████░░░░░░░░░░░   56.30 % 
-VS Code                  7 hrs 16 mins       ███████░░░░░░░░░░░░░░░░░░   29.18 % 
-Eclipse                  3 hrs 37 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.52 % 
+Claude Code              13 hrs 39 mins      █████████████░░░░░░░░░░░░   53.61 % 
+VS Code                  7 hrs 5 mins        ███████░░░░░░░░░░░░░░░░░░   27.87 % 
+Eclipse                  4 hrs 43 mins       █████░░░░░░░░░░░░░░░░░░░░   18.52 % 
 
 🐱‍💻 프로젝트들: 
-lina                     9 hrs 47 mins       ██████████░░░░░░░░░░░░░░░   39.27 % 
-1008_utils               4 hrs 48 mins       █████░░░░░░░░░░░░░░░░░░░░   19.32 % 
-workspace-egov           2 hrs 8 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.61 % 
-Downloads                1 hr 52 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.51 % 
-1010_doc-inbox           1 hr 34 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.35 % 
+lina                     11 hrs 57 mins      ████████████░░░░░░░░░░░░░   46.94 % 
+1008_utils               4 hrs 48 mins       █████░░░░░░░░░░░░░░░░░░░░   18.90 % 
+workspace-egov           2 hrs 8 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.42 % 
+Downloads                1 hr 46 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.95 % 
+1010_doc-inbox           1 hr 34 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.21 % 
 
 💻 운영 체제들: 
-Windows                  24 hrs 54 mins      █████████████████████████   100.00 % 
+Windows                  25 hrs 28 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 15 hrs 42 mins (63.07%)
+⏱ AI Coding Time: 15 hrs 34 mins (61.17%)
 
-✍️ 4,781 lines written by AI, 867 lines written by hand (84.65% AI-written)
+✍️ 2,889 lines written by AI, 966 lines written by hand (74.94% AI-written)
 
-🔤 6,380,738 Input Tokens, 1,334,458 Output Tokens
+🔤 6,703,625 Input Tokens, 1,363,308 Output Tokens
 
-💵 $153.84 Estimated AI Cost This Week
+💵 $137.28 Estimated AI Cost This Week
 
-🧠 18 AI Sessions, 247 AI Prompts
+🧠 18 AI Sessions, 268 AI Prompts
 
-Opus                     4,969 lines         █████████████████████████   100.00 % 
+Opus                     3,067 lines         █████████████████████████   100.00 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 84.65% of written lines came from AI
-📄 Detailed Prompter — average 888 characters per prompt
-🔁 Iterative Prompter — average 14 prompts per session
-🚀 High AI Trust — 19.57% of changed lines were hand-edited
+🤖 AI-Driven — 74.94% of written lines came from AI
+📄 Detailed Prompter — average 1,378 characters per prompt
+🔁 Iterative Prompter — average 15 prompts per session
+🚀 High AI Trust — 30.47% of changed lines were hand-edited
 ```
 
 **저는 주로 JavaScript 언어를 사용해요.** 
@@ -152,7 +152,7 @@ TypeScript               1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 16/12/2026 22:45:04 UTC
+ Last Updated on 17/12/2026 19:49:59 UTC
 <!--END_SECTION:waka-->
 
 <div align="center">
