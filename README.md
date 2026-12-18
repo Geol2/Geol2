@@ -61,30 +61,30 @@
 ------------
 
   <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C601%20hrs%2037%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C603%20hrs%202%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-516%20hrs%2029%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-516%20hrs%2056%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
 **저는 저녁형 인간이에요. 🦉** 
 
 ```text
-🌞 아침                     805 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.21 % 
-🌆 낮　                     1886 commits        ████████░░░░░░░░░░░░░░░░░   33.29 % 
-🌃 저녁                     1728 commits        ████████░░░░░░░░░░░░░░░░░   30.50 % 
-🌙 밤　                     1246 commits        █████░░░░░░░░░░░░░░░░░░░░   21.99 % 
+🌞 아침                     806 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.22 % 
+🌆 낮　                     1888 commits        ████████░░░░░░░░░░░░░░░░░   33.31 % 
+🌃 저녁                     1728 commits        ████████░░░░░░░░░░░░░░░░░   30.49 % 
+🌙 밤　                     1246 commits        █████░░░░░░░░░░░░░░░░░░░░   21.98 % 
 ```
 📅 **제가 가장 생산적인 날은 월요일이에요.** 
 
 ```text
-월요일                      868 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.32 % 
-화요일                      860 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.18 % 
-수요일                      845 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.92 % 
-목요일                      754 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.31 % 
-금요일                      780 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.77 % 
-토요일                      866 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.29 % 
-일요일                      692 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.22 % 
+월요일                      868 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.31 % 
+화요일                      860 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.17 % 
+수요일                      845 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.91 % 
+목요일                      754 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.30 % 
+금요일                      783 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.81 % 
+토요일                      866 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.28 % 
+일요일                      692 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.21 % 
 ```
 
 
@@ -94,49 +94,49 @@
 🕑︎ Timezone: Asia/Seoul
 
 💬 프로그래밍 언어들: 
-JavaScript               5 hrs 58 mins       ██████░░░░░░░░░░░░░░░░░░░   23.46 % 
-Markdown                 4 hrs 6 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.15 % 
-C++                      3 hrs 49 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.04 % 
-Java                     3 hrs 29 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.69 % 
-Other                    2 hrs 2 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.03 % 
+JavaScript               3 hrs 51 mins       █████░░░░░░░░░░░░░░░░░░░░   18.24 % 
+C++                      3 hrs 49 mins       █████░░░░░░░░░░░░░░░░░░░░   18.14 % 
+Markdown                 2 hrs 58 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.09 % 
+Java                     2 hrs 18 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.92 % 
+Other                    2 hrs 4 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.80 % 
 
 🔥 에디터들: 
-Claude Code              13 hrs 39 mins      █████████████░░░░░░░░░░░░   53.61 % 
-VS Code                  7 hrs 5 mins        ███████░░░░░░░░░░░░░░░░░░   27.87 % 
-Eclipse                  4 hrs 43 mins       █████░░░░░░░░░░░░░░░░░░░░   18.52 % 
+Claude Code              10 hrs 41 mins      █████████████░░░░░░░░░░░░   50.61 % 
+VS Code                  5 hrs 43 mins       ███████░░░░░░░░░░░░░░░░░░   27.09 % 
+Eclipse                  4 hrs 42 mins       ██████░░░░░░░░░░░░░░░░░░░   22.31 % 
 
 🐱‍💻 프로젝트들: 
-lina                     11 hrs 57 mins      ████████████░░░░░░░░░░░░░   46.94 % 
-1008_utils               4 hrs 48 mins       █████░░░░░░░░░░░░░░░░░░░░   18.90 % 
-workspace-egov           2 hrs 8 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.42 % 
-Downloads                1 hr 46 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.95 % 
-1010_doc-inbox           1 hr 34 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.21 % 
+lina                     10 hrs 13 mins      ████████████░░░░░░░░░░░░░   48.44 % 
+1008_utils               4 hrs 48 mins       ██████░░░░░░░░░░░░░░░░░░░   22.80 % 
+Downloads                1 hr 46 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.39 % 
+momentum_v3              1 hr 11 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.62 % 
+workspace-egov           49 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.92 % 
 
 💻 운영 체제들: 
-Windows                  25 hrs 28 mins      █████████████████████████   100.00 % 
+Windows                  21 hrs 6 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 15 hrs 34 mins (61.17%)
+⏱ AI Coding Time: 11 hrs 51 mins (56.14%)
 
-✍️ 2,889 lines written by AI, 966 lines written by hand (74.94% AI-written)
+✍️ 2,453 lines written by AI, 828 lines written by hand (74.76% AI-written)
 
-🔤 6,703,625 Input Tokens, 1,363,308 Output Tokens
+🔤 6,105,957 Input Tokens, 1,141,651 Output Tokens
 
-💵 $137.28 Estimated AI Cost This Week
+💵 $114.30 Estimated AI Cost This Week
 
-🧠 18 AI Sessions, 268 AI Prompts
+🧠 18 AI Sessions, 214 AI Prompts
 
-Opus                     3,067 lines         █████████████████████████   100.00 % 
+Opus                     2,631 lines         █████████████████████████   100.00 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 74.94% of written lines came from AI
-📄 Detailed Prompter — average 1,378 characters per prompt
-🔁 Iterative Prompter — average 15 prompts per session
-🚀 High AI Trust — 30.47% of changed lines were hand-edited
+🤖 AI-Driven — 74.76% of written lines came from AI
+📚 Verbose Prompter — average 1,578 characters per prompt
+🔁 Iterative Prompter — average 12 prompts per session
+🚀 High AI Trust — 30.76% of changed lines were hand-edited
 ```
 
 **저는 주로 JavaScript 언어를 사용해요.** 
@@ -152,7 +152,7 @@ TypeScript               1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 17/12/2026 19:49:59 UTC
+ Last Updated on 18/12/2026 19:49:13 UTC
 <!--END_SECTION:waka-->
 
 <div align="center">
