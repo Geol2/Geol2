@@ -61,9 +61,9 @@
 ------------
 
   <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C603%20hrs%202%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C609%20hrs%2030%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-516%20hrs%2056%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-522%20hrs%2011%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -94,49 +94,49 @@
 🕑︎ Timezone: Asia/Seoul
 
 💬 프로그래밍 언어들: 
-JavaScript               3 hrs 51 mins       █████░░░░░░░░░░░░░░░░░░░░   18.24 % 
-C++                      3 hrs 49 mins       █████░░░░░░░░░░░░░░░░░░░░   18.14 % 
-Markdown                 2 hrs 58 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.09 % 
-Java                     2 hrs 18 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.92 % 
-Other                    2 hrs 4 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.80 % 
+JavaScript               5 hrs 41 mins       ██████░░░░░░░░░░░░░░░░░░░   22.35 % 
+C++                      3 hrs 49 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.02 % 
+Markdown                 3 hrs 29 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.67 % 
+Java Properties          3 hrs 4 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.03 % 
+Java                     2 hrs 34 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.08 % 
 
 🔥 에디터들: 
-Claude Code              10 hrs 41 mins      █████████████░░░░░░░░░░░░   50.61 % 
-VS Code                  5 hrs 43 mins       ███████░░░░░░░░░░░░░░░░░░   27.09 % 
-Eclipse                  4 hrs 42 mins       ██████░░░░░░░░░░░░░░░░░░░   22.31 % 
+Claude Code              13 hrs 59 mins      ██████████████░░░░░░░░░░░   54.90 % 
+Eclipse                  5 hrs 54 mins       ██████░░░░░░░░░░░░░░░░░░░   23.15 % 
+VS Code                  5 hrs 35 mins       █████░░░░░░░░░░░░░░░░░░░░   21.95 % 
 
 🐱‍💻 프로젝트들: 
-lina                     10 hrs 13 mins      ████████████░░░░░░░░░░░░░   48.44 % 
-1008_utils               4 hrs 48 mins       ██████░░░░░░░░░░░░░░░░░░░   22.80 % 
-Downloads                1 hr 46 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.39 % 
-momentum_v3              1 hr 11 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.62 % 
-workspace-egov           49 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.92 % 
+lina                     15 hrs 24 mins      ███████████████░░░░░░░░░░   60.41 % 
+1008_utils               4 hrs 48 mins       █████░░░░░░░░░░░░░░░░░░░░   18.87 % 
+Downloads                1 hr 46 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.95 % 
+momentum_v3              49 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.26 % 
+workspace-egov           49 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.24 % 
 
 💻 운영 체제들: 
-Windows                  21 hrs 6 mins       █████████████████████████   100.00 % 
+Windows                  25 hrs 29 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 11 hrs 51 mins (56.14%)
+⏱ AI Coding Time: 15 hrs 28 mins (60.72%)
 
-✍️ 2,453 lines written by AI, 828 lines written by hand (74.76% AI-written)
+✍️ 2,092 lines written by AI, 849 lines written by hand (71.13% AI-written)
 
-🔤 6,105,957 Input Tokens, 1,141,651 Output Tokens
+🔤 8,180,270 Input Tokens, 1,739,651 Output Tokens
 
-💵 $114.30 Estimated AI Cost This Week
+💵 $147.28 Estimated AI Cost This Week
 
-🧠 18 AI Sessions, 214 AI Prompts
+🧠 18 AI Sessions, 286 AI Prompts
 
-Opus                     2,631 lines         █████████████████████████   100.00 % 
+Opus                     2,283 lines         █████████████████████████   100.00 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 74.76% of written lines came from AI
-📚 Verbose Prompter — average 1,578 characters per prompt
-🔁 Iterative Prompter — average 12 prompts per session
-🚀 High AI Trust — 30.76% of changed lines were hand-edited
+🤖 AI-Driven — 71.13% of written lines came from AI
+📚 Verbose Prompter — average 2,044 characters per prompt
+🔁 Iterative Prompter — average 16 prompts per session
+🚀 High AI Trust — 35.03% of changed lines were hand-edited
 ```
 
 **저는 주로 JavaScript 언어를 사용해요.** 
@@ -152,7 +152,7 @@ TypeScript               1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 18/12/2026 19:49:13 UTC
+ Last Updated on 19/12/2026 19:13:54 UTC
 <!--END_SECTION:waka-->
 
 <div align="center">
