@@ -67,6 +67,78 @@
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
+**저는 저녁형 인간이에요. 🦉** 
+
+```text
+🌞 아침                     810 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.10 % 
+🌆 낮　                     1941 commits        ████████░░░░░░░░░░░░░░░░░   33.79 % 
+🌃 저녁                     1745 commits        ████████░░░░░░░░░░░░░░░░░   30.37 % 
+🌙 밤　                     1249 commits        █████░░░░░░░░░░░░░░░░░░░░   21.74 % 
+```
+📅 **제가 가장 생산적인 날은 월요일이에요.** 
+
+```text
+월요일                      882 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.35 % 
+화요일                      868 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.11 % 
+수요일                      861 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.99 % 
+목요일                      790 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.75 % 
+금요일                      786 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.68 % 
+토요일                      866 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.07 % 
+일요일                      692 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.05 % 
+```
+
+
+📊 **저는 이번주를 이렇게 시간을 보냈어요.** 
+
+```text
+🕑︎ Timezone: Asia/Seoul
+
+💬 프로그래밍 언어들: 
+Java                     6 hrs 1 min         ███████░░░░░░░░░░░░░░░░░░   28.55 % 
+JavaScript               5 hrs 27 mins       ██████░░░░░░░░░░░░░░░░░░░   25.85 % 
+C++                      3 hrs 13 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.23 % 
+Java Properties          2 hrs 3 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.75 % 
+Python                   1 hr 16 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.03 % 
+
+🔥 에디터들: 
+Claude Code              10 hrs 6 mins       ████████████░░░░░░░░░░░░░   47.88 % 
+Eclipse                  6 hrs 49 mins       ████████░░░░░░░░░░░░░░░░░   32.29 % 
+VS Code                  4 hrs 11 mins       █████░░░░░░░░░░░░░░░░░░░░   19.83 % 
+
+🐱‍💻 프로젝트들: 
+lina                     15 hrs 16 mins      ██████████████████░░░░░░░   72.36 % 
+1008_utils               3 hrs 33 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.87 % 
+1005_Problem-Solved      1 hr 16 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.03 % 
+dworks5.0                26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.11 % 
+Geol2.github.io          24 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.95 % 
+
+💻 운영 체제들: 
+Windows                  21 hrs 7 mins       █████████████████████████   100.00 % 
+```
+
+🤖 **AI Coding This Week** 
+
+```text
+⏱ AI Coding Time: 12 hrs 55 mins (61.19%)
+
+✍️ 4,672 lines written by AI, 1,128 lines written by hand (80.55% AI-written)
+
+🔤 6,372,134 Input Tokens, 1,342,835 Output Tokens
+
+💵 $105.82 Estimated AI Cost This Week
+
+🧠 11 AI Sessions, 180 AI Prompts
+
+Opus                     9,412 lines         █████████████████████████   100.00 % 
+Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🔎 AI Coding Insights:
+🤖 AI-Driven — 80.55% of written lines came from AI
+📚 Verbose Prompter — average 1,575 characters per prompt
+🔁 Iterative Prompter — average 16 prompts per session
+🚀 High AI Trust — 24.24% of changed lines were hand-edited
+```
+
 **저는 주로 JavaScript 언어를 사용해요.** 
 
 ```text
@@ -80,7 +152,7 @@ TypeScript               1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 25/12/2026 20:39:28 UTC
+ Last Updated on 26/12/2026 19:31:42 UTC
 <!--END_SECTION:waka-->
 
 <div align="center">
