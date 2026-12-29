@@ -70,21 +70,21 @@
 **저는 저녁형 인간이에요. 🦉** 
 
 ```text
-🌞 아침                     821 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.12 % 
-🌆 낮　                     1982 commits        █████████░░░░░░░░░░░░░░░░   34.09 % 
-🌃 저녁                     1751 commits        ████████░░░░░░░░░░░░░░░░░   30.12 % 
-🌙 밤　                     1260 commits        █████░░░░░░░░░░░░░░░░░░░░   21.67 % 
+🌞 아침                     854 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.16 % 
+🌆 낮　                     2130 commits        █████████░░░░░░░░░░░░░░░░   35.31 % 
+🌃 저녁                     1770 commits        ███████░░░░░░░░░░░░░░░░░░   29.34 % 
+🌙 밤　                     1278 commits        █████░░░░░░░░░░░░░░░░░░░░   21.19 % 
 ```
-📅 **제가 가장 생산적인 날은 월요일이에요.** 
+📅 **제가 가장 생산적인 날은 화요일이에요.** 
 
 ```text
-월요일                      893 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.36 % 
-화요일                      886 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.24 % 
-수요일                      873 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.02 % 
-목요일                      815 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.02 % 
-금요일                      789 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.57 % 
-토요일                      866 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.90 % 
-일요일                      692 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.90 % 
+월요일                      926 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.35 % 
+화요일                      951 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.77 % 
+수요일                      909 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.07 % 
+목요일                      890 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.75 % 
+금요일                      798 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.23 % 
+토요일                      866 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.36 % 
+일요일                      692 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.47 % 
 ```
 
 
@@ -94,49 +94,49 @@
 🕑︎ Timezone: Asia/Seoul
 
 💬 프로그래밍 언어들: 
-Java                     6 hrs 1 min         ███████░░░░░░░░░░░░░░░░░░   28.55 % 
-JavaScript               5 hrs 27 mins       ██████░░░░░░░░░░░░░░░░░░░   25.85 % 
-C++                      3 hrs 13 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.23 % 
-Java Properties          2 hrs 3 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.75 % 
-Python                   1 hr 16 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.03 % 
+Java                     4 hrs 59 mins       ████████░░░░░░░░░░░░░░░░░   32.64 % 
+C++                      3 hrs 13 mins       █████░░░░░░░░░░░░░░░░░░░░   21.01 % 
+JavaScript               2 hrs 32 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.56 % 
+Java Properties          1 hr 3 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   06.90 % 
+Markdown                 49 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.41 % 
 
 🔥 에디터들: 
-Claude Code              10 hrs 6 mins       ████████████░░░░░░░░░░░░░   47.88 % 
-Eclipse                  6 hrs 49 mins       ████████░░░░░░░░░░░░░░░░░   32.29 % 
-VS Code                  4 hrs 11 mins       █████░░░░░░░░░░░░░░░░░░░░   19.83 % 
+Claude Code              7 hrs 24 mins       ████████████░░░░░░░░░░░░░   48.41 % 
+Eclipse                  4 hrs 10 mins       ███████░░░░░░░░░░░░░░░░░░   27.32 % 
+VS Code                  3 hrs 42 mins       ██████░░░░░░░░░░░░░░░░░░░   24.27 % 
 
 🐱‍💻 프로젝트들: 
-lina                     15 hrs 16 mins      ██████████████████░░░░░░░   72.36 % 
-1008_utils               3 hrs 33 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.87 % 
-1005_Problem-Solved      1 hr 16 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.03 % 
-dworks5.0                26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.11 % 
-Geol2.github.io          24 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.95 % 
+lina                     10 hrs 5 mins       ████████████████░░░░░░░░░   65.93 % 
+1008_utils               3 hrs 33 mins       ██████░░░░░░░░░░░░░░░░░░░   23.27 % 
+1005_Problem-Solved      48 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.23 % 
+dworks5.0                26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.91 % 
+Geol2.github.io          15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.70 % 
 
 💻 운영 체제들: 
-Windows                  21 hrs 7 mins       █████████████████████████   100.00 % 
+Windows                  15 hrs 18 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 12 hrs 55 mins (61.19%)
+⏱ AI Coding Time: 9 hrs 9 mins (59.84%)
 
-✍️ 4,672 lines written by AI, 1,128 lines written by hand (80.55% AI-written)
+✍️ 4,323 lines written by AI, 1,105 lines written by hand (79.64% AI-written)
 
-🔤 6,372,134 Input Tokens, 1,342,835 Output Tokens
+🔤 4,430,586 Input Tokens, 1,005,388 Output Tokens
 
-💵 $105.82 Estimated AI Cost This Week
+💵 $79.64 Estimated AI Cost This Week
 
-🧠 11 AI Sessions, 180 AI Prompts
+🧠 8 AI Sessions, 140 AI Prompts
 
-Opus                     9,412 lines         █████████████████████████   100.00 % 
+Opus                     9,063 lines         █████████████████████████   100.00 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 80.55% of written lines came from AI
-📚 Verbose Prompter — average 1,575 characters per prompt
-🔁 Iterative Prompter — average 16 prompts per session
-🚀 High AI Trust — 24.24% of changed lines were hand-edited
+🤖 AI-Driven — 79.64% of written lines came from AI
+📚 Verbose Prompter — average 1,574 characters per prompt
+🔁 Iterative Prompter — average 18 prompts per session
+🚀 High AI Trust — 24.76% of changed lines were hand-edited
 ```
 
 **저는 주로 JavaScript 언어를 사용해요.** 
@@ -152,7 +152,7 @@ TypeScript               1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 29/12/2026 00:20:02 UTC
+ Last Updated on 29/12/2026 21:58:51 UTC
 <!--END_SECTION:waka-->
 
 <div align="center">
